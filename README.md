@@ -1,4 +1,4 @@
-```markdown
+
 # Dual-Phase (I/Q) Lock-In Amplifier Demodulator Core IC (SKY130A)
 
 A mixed-signal **Dual-Phase (I/Q) Lock-In Demodulator Core** integrated circuit designed in the **SkyWater 130nm (`sky130A`)** process using open-source EDA tools (**Xschem**, **Ngspice**, **Magic VLSI**, and **Netgen**).
@@ -81,4 +81,4 @@ The top-level core (`iq_lockin_core`) integrates three sub-blocks plus a matched
 * **Circuit Simulation:** Ngspice
 * **Physical Layout & DRC:** Magic VLSI (`8.3`)
 * **Layout vs. Schematic (LVS):** Netgen (`1.5`)
-```
+
