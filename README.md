@@ -79,3 +79,14 @@ The top-level core (`iq_lockin_core`) integrates three sub-blocks plus a matched
 │
 └── lvs/
     └── Netgen LVS comparison reports (.rpt)
+```
+
+---
+
+## Tools & PDK
+
+- **PDK:** SkyWater 130nm (`sky130A`) via `iic-osic-tools`
+- **Schematic Capture:** Xschem
+- **Circuit Simulation:** Ngspice
+- **Physical Layout & DRC:** Magic VLSI (`8.3`)
+- **Layout vs. Schematic (LVS):** Netgen (`1.5`)
