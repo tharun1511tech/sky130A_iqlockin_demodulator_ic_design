@@ -1,0 +1,32 @@
+* Block 2: CMOS Transmission-Gate Switch (Ron vs Vin & Roff Check)
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+Vdd vdd 0 1.8
+Vin in 0 0
+Vtest out in -0.01
+
+* Gate control voltages (ON by default: gn=1.8V, gp=0V)
+Vgn g_n 0 1.8
+Vgp g_p 0 0
+
+* CMOS Transmission Gate (LVT for flat Ron around 0.9V)
+XN1 out g_n in 0 sky130_fd_pr__nfet_01v8_lvt W=4 L=0.35
+XP1 out g_p in vdd sky130_fd_pr__pfet_01v8_lvt W=12 L=0.35
+
+.control
+echo ===== 1. ON-Resistance (0V to 1.8V) =====
+dc Vin 0 1.8 0.05
+let ron = 0.01 / abs(i(Vtest))
+meas dc ron_0p9 find ron at=0.9
+meas dc ron_max max ron from=0.0 to=1.8
+plot ron
+
+echo ===== 2. OFF-Resistance at 0.9V =====
+alter Vgn = 0
+alter Vgp = 1.8
+alter Vin = 0.9
+op
+let roff_0p9 = 0.01 / abs(i(Vtest))
+print roff_0p9
+.endc
+.end

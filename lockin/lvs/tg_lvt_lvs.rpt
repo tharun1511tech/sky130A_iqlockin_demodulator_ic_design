@@ -1,0 +1,70 @@
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__nfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8_lvt     |Circuit 2: sky130_fd_pr__nfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8_lvt and sky130_fd_pr__nfet_01v8_lvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__pfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8_lvt     |Circuit 2: sky130_fd_pr__pfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8_lvt and sky130_fd_pr__pfet_01v8_lvt are equivalent.
+
+Cell tg_lvt_lvs (0) disconnected node: vdd
+Cell tg_lvt_lvs (0) disconnected node: vss
+Subcircuit summary:
+Circuit 1: tg_lvt_lvs                      |Circuit 2: tg_lvt                          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__nfet_01v8_lvt (1)            |sky130_fd_pr__nfet_01v8_lvt (1)            
+sky130_fd_pr__pfet_01v8_lvt (1)            |sky130_fd_pr__pfet_01v8_lvt (1)            
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely with port and property errors.
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance sky130_fd_pr__pfet_01v8_lvt:1 pin sky130_fd_pr__pfet_01v8_lvt_C57P9N_0.B connections are no connects (1)
+    Circuit2 instance sky130_fd_pr__pfet_01v8_lvt:XP1 pin vdd connections are tied together (0)
+  Parallelized instances disagree on pin connections.
+    Circuit1 instance sky130_fd_pr__nfet_01v8_lvt:0 pin sky130_fd_pr__nfet_01v8_lvt_DKML3M_0.B connections are no connects (1)
+    Circuit2 instance sky130_fd_pr__nfet_01v8_lvt:XN1 pin vss connections are tied together (0)
+
+Subcircuit pins:
+Circuit 1: tg_lvt_lvs                      |Circuit 2: tg_lvt                          
+-------------------------------------------|-------------------------------------------
+en                                         |en                                         
+en_b                                       |en_b                                       
+a                                          |a                                          
+b                                          |b                                          
+(no pin, node is sky130_fd_pr__pfet_01v8_l |vdd                                        
+(no pin, node is sky130_fd_pr__nfet_01v8_l |vss                                        
+vdd                                        |(no matching pin)                          
+vss                                        |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists for tg_lvt_lvs and tg_lvt altered to match.
+Device classes tg_lvt_lvs and tg_lvt are equivalent.
+
+Final result: Top level cell failed pin matching.
+
+The following cells had property errors:
+ tg_lvt_lvs

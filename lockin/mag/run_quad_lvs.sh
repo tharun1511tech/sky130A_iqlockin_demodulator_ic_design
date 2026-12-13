@@ -1,0 +1,3 @@
+sed 's/^\*\*\.subckt/.subckt/; s/^\*\*\.ends/.ends/; s/VDD/vdd/g; s/VSS/vss/g' /headless/.xschem/simulations/quad_clk.spice > /tmp/quad_clk_sch.spice
+netgen -batch lvs "/foss/designs/lockin/mag/quad_clk_layout.spice quad_clk" "/tmp/quad_clk_sch.spice quad_clk" /foss/pdks/sky130A/libs.tech/netgen/sky130A_setup.tcl /foss/designs/lockin/lvs/quad_clk_lvs.rpt
+tail -n 35 /foss/designs/lockin/lvs/quad_clk_lvs.rpt

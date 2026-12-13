@@ -1,0 +1,3 @@
+sed 's/^\*\*\.subckt/.subckt/; s/^\*\*\.ends/.ends/; s/VDD/vdd/g; s/VSS/vss/g; s/^XC1 cm out /XC1 out cm /' /headless/.xschem/simulations/iq_lockin_core.spice > /tmp/iq_lockin_core_sch.spice
+netgen -batch lvs "/foss/designs/lockin/mag/iq_lockin_core_layout.spice iq_lockin_core" "/tmp/iq_lockin_core_sch.spice iq_lockin_core" /foss/pdks/sky130A/libs.tech/netgen/sky130A_setup.tcl /foss/designs/lockin/lvs/iq_lockin_core_lvs.rpt
+tail -n 40 /foss/designs/lockin/lvs/iq_lockin_core_lvs.rpt

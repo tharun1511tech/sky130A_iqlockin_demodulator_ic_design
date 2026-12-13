@@ -1,0 +1,45 @@
+* Block 1: 2-Stage CMOS Miller Op-Amp (Open-Loop AC & DC Check - v3)
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+Vdd vdd 0 1.8
+Vinn inn 0 dc 0.9 ac 1
+
+* DC feedback / AC open-loop isolation
+Lfb out inp 1G
+Cdc inp 0 1G
+
+* Reference bias current (10 uA)
+Ib vbp 0 10u
+XPb vbp vbp vdd vdd sky130_fd_pr__pfet_01v8 W=20 L=0.5
+
+* Stage 1: PMOS diff pair (W=40 L=0.5 m=2) + NMOS active mirror load
+XPt tail vbp vdd vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5
+XP1 d1 inp tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XP2 d2 inn tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XN1 d1 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+XN2 d2 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+
+* Stage 2: Common-source NMOS + PMOS current-source load
+XN3 out d2 0 0 sky130_fd_pr__nfet_01v8 W=8 L=1
+XP3 out vbp vdd vdd sky130_fd_pr__pfet_01v8 W=80 L=0.5
+
+* Miller compensation + load capacitance
+Rc d2 cm 2k
+Cc cm out 1p
+CL out 0 2p
+
+.control
+set units=degrees
+op
+print v(out) v(tail) v(d1) v(d2) v(vbp)
+print i(Vdd)
+
+ac dec 20 1 100Meg
+meas ac dc_gain find vdb(out) at=1
+meas ac ugb when vdb(out)=0 fall=1
+meas ac ph_ugb find vp(out) when vdb(out)=0 fall=1
+let pm = 180 + ph_ugb
+print pm
+plot vdb(out) vp(out) xlog
+.endc
+.end

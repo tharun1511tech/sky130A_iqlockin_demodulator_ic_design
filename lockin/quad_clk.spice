@@ -1,0 +1,61 @@
+* Block 3: Transistor-Level ÷4 Johnson Counter (0, 90, 180, 270 deg at 1 kHz)
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+Vdd vdd 0 1.8
+Vclk clk 0 PULSE(0 1.8 125u 100n 100n 125u 250u)
+Vrst rst_n 0 PULSE(0 1.8 50u 100n 100n 10 20)
+
+* --- Basic CMOS Gate Subcircuits ---
+.subckt inv a y vdd
+XP y a vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XN y a 0 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.15
+.ends inv
+
+.subckt nand2 a b y vdd
+XP1 y a vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XP2 y b vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XN1 y a nmid 0 sky130_fd_pr__nfet_01v8 W=1.0 L=0.15
+XN2 nmid b 0 0 sky130_fd_pr__nfet_01v8 W=1.0 L=0.15
+.ends nand2
+
+.subckt tg a b en en_b vdd
+XN a en b 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.15
+XP a en_b b vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+.ends tg
+
+* --- Static Master-Slave D-Flip-Flop with Active-Low Reset ---
+.subckt dff d clk rst_n q qb vdd
+Xci clk clkb vdd inv
+* Master latch
+Xtg1 d m1 clkb clk vdd tg
+Xi1 m1 m2 vdd inv
+Xn1 m2 rst_n m3 vdd nand2
+Xtg2 m3 m1 clk clkb vdd tg
+* Slave latch
+Xtg3 m2 s1 clk clkb vdd tg
+Xn2 s1 rst_n qb vdd nand2
+Xi2 qb q vdd inv
+Xtg4 q s1 clkb clk vdd tg
+.ends dff
+
+* --- Johnson Counter (DFF1 -> DFF2 -> inverted back to DFF1) ---
+Xdff1 q270 clk rst_n q0 q180 vdd dff
+Xdff2 q0 clk rst_n q90 q270 vdd dff
+
+* Small capacitive loads (representing switch gates)
+C0 q0 0 20f
+C90 q90 0 20f
+C180 q180 0 20f
+C270 q270 0 20f
+
+.control
+tran 1u 3m
+meas tran f_q0 trig v(q0) val=0.9 rise=1 targ v(q0) val=0.9 rise=2
+let freq_khz = 1e-3 / f_q0
+meas tran t_q0 when v(q0)=0.9 rise=2
+meas tran t_q90 when v(q90)=0.9 rise=2
+let phase_shift_us = (t_q90 - t_q0) * 1e6
+print freq_khz phase_shift_us
+plot v(clk)+6 v(q0)+4 v(q90)+2 v(q180)
+.endc
+.end

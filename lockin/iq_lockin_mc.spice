@@ -1,0 +1,106 @@
+* Step 7f: 10-Run Monte Carlo Mismatch Simulation (SKY130A, 1.8V)
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice mc
+.param mc_mm_switch=1 mc_pr_switch=1
+.param phi=45
+
+Vdd vdd 0 1.8
+Vref inn 0 0.9
+
+* Input: 0.9V DC + 400mV 100Hz hum + 200mV 1kHz signal (phi = 45 deg)
+Vhum hum 0 SIN(0.9 0.4 100)
+Vsig vin_ac hum SIN(0 0.2 1k 0 0 {phi})
+
+* Clocks: 4 kHz master clock (100ps crisp edges) + active-low reset
+Vclk clk 0 PULSE(0 1.8 125u 100p 100p 124.9998u 250u)
+Vrst rst_n 0 PULSE(0 1.8 50u 100n 100n 10 20)
+
+* --- BLOCK 1: 2-Stage Miller Op-Amp as Av = -1 Inverter ---
+Rin vin_ac inp 20k
+Rfb inp vinv 20k
+Ib vbp 0 10u
+XPb vbp vbp vdd vdd sky130_fd_pr__pfet_01v8 W=20 L=0.5
+XPt tail vbp vdd vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5
+XP1 d1 inp tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XP2 d2 inn tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XN1 d1 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+XN2 d2 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+XN3 vinv d2 0 0 sky130_fd_pr__nfet_01v8 W=8 L=1
+XP3 vinv vbp vdd vdd sky130_fd_pr__pfet_01v8 W=80 L=0.5
+Rc d2 cm 2k
+Cc cm vinv 1p
+
+* --- BLOCK 3: Quadrature Clock Divider with Hold-Time Buffers ---
+.subckt inv a y vdd
+XP y a vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XN y a 0 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.15
+.ends inv
+
+.subckt nand2 a b y vdd
+XP1 y a vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XP2 y b vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+XN1 y a nmid 0 sky130_fd_pr__nfet_01v8 W=1.0 L=0.15
+XN2 nmid b 0 0 sky130_fd_pr__nfet_01v8 W=1.0 L=0.15
+.ends nand2
+
+.subckt tg_dig a b en en_b vdd
+XN a en b 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.15
+XP a en_b b vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.15
+.ends tg_dig
+
+.subckt dff d clk rst_n q qb vdd
+Xci clk clkb vdd inv
+Xtg1 d m1 clkb clk vdd tg_dig
+Xi1 m1 m2 vdd inv
+Xn1 m2 rst_n m3 vdd nand2
+Xtg2 m3 m1 clk clkb vdd tg_dig
+Xtg3 m2 s1 clk clkb vdd tg_dig
+Xn2 s1 rst_n qb vdd nand2
+Xi2 qb q vdd inv
+Xtg4 q s1 clkb clk vdd tg_dig
+.ends dff
+
+.subckt dly_buf a y vdd
+XP1 m a vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.5
+XN1 m a 0 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.5
+XP2 y m vdd vdd sky130_fd_pr__pfet_01v8 W=1.0 L=0.5
+XN2 y m 0 0 sky130_fd_pr__nfet_01v8 W=0.5 L=0.5
+.ends dly_buf
+
+Xbuf1 q270 d1_del vdd dly_buf
+Xbuf2 q0 d2_del vdd dly_buf
+Xdff1 d1_del clk rst_n q0 q180 vdd dff
+Xdff2 d2_del clk rst_n q90 q270 vdd dff
+
+* --- BLOCK 2: 4x LVT Transmission-Gate Switches ---
+.subckt tg_lvt a b en en_b vdd
+XN a en b 0 sky130_fd_pr__nfet_01v8_lvt W=4 L=0.35
+XP a en_b b vdd sky130_fd_pr__pfet_01v8_lvt W=12 L=0.35
+.ends tg_lvt
+
+Xsw1 vin_ac i_sw q0 q180 vdd tg_lvt
+Xsw2 vinv i_sw q180 q0 vdd tg_lvt
+Xsw3 vin_ac q_sw q90 q270 vdd tg_lvt
+Xsw4 vinv q_sw q270 q90 vdd tg_lvt
+
+* --- External RC Low-Pass Filters ---
+Rlpf_i i_sw i_out 100k
+Clpf_i i_out 0 220n
+Rlpf_q q_sw q_out 100k
+Clpf_q q_out 0 220n
+
+.control
+set run = 1
+while $run <= 10
+  echo ===== MC Run $run =====
+  reset
+  tran 20u 100m
+  meas tran i_avg avg v(i_out) from=80m to=100m
+  meas tran q_avg avg v(q_out) from=80m to=100m
+  let I_val = i_avg - 0.9
+  let Q_val = q_avg - 0.9
+  let R_val = sqrt(I_val*I_val + Q_val*Q_val)
+  echo RESULT run $run I $&I_val Q $&Q_val R $&R_val
+  @ run = $run + 1
+end
+.endc
+.end

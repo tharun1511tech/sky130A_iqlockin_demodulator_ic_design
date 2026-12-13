@@ -1,0 +1,41 @@
+* NGSPICE file created from opamp_lvs.ext - technology: sky130A
+
+.subckt opamp_lvs vdd vss inp inn ibias out
+X0 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 inn sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X1 vdd ibias out vdd sky130_fd_pr__pfet_01v8 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X2 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 sky130_fd_pr__res_high_po_0p69_DU9LQN_0.R2 vss sky130_fd_pr__res_high_po_0p69 l=0.69
+X3 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inp sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X4 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 inn sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X5 out sky130_fd_pr__res_high_po_0p69_DU9LQN_0.R2 sky130_fd_pr__cap_mim_m3_1 l=22.4 w=22.4
+X6 vdd ibias out vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X7 out ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X8 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S inp sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X9 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X10 vss sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 out vss sky130_fd_pr__nfet_01v8 ad=1.16 pd=8.58 as=0.58 ps=4.29 w=4 l=1
+X11 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S inp sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X12 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inn sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X13 out sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 vss vss sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.29 as=1.16 ps=8.58 w=4 l=1
+X14 out ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X15 vdd ibias out vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X16 vdd ibias ibias vdd sky130_fd_pr__pfet_01v8 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X17 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inp sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X18 vdd ibias sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X19 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inp sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X20 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 inn sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X21 vdd ibias sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X22 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S inp sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X23 vdd ibias out vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X24 ibias ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X25 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 inn sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X26 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inn sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X27 sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vss vss sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=1
+X28 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X29 out ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=2.9 ps=20.58 w=10 l=0.5
+X30 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S inp sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X31 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inn sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 vdd sky130_fd_pr__pfet_01v8 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X32 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inn sky130_fd_pr__nfet_01v8_EGPB7B_0.G0 vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X33 out ibias vdd vdd sky130_fd_pr__pfet_01v8 ad=1.45 pd=10.29 as=1.45 ps=10.29 w=10 l=0.5
+X34 sky130_fd_pr__pfet_01v8_3NWPE3_0.D0 inp sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vdd sky130_fd_pr__pfet_01v8 ad=2.9 pd=20.58 as=1.45 ps=10.29 w=10 l=0.5
+X35 sky130_fd_pr__nfet_01v8_NDDCQ2_0.S sky130_fd_pr__nfet_01v8_NDDCQ2_0.S vss vss sky130_fd_pr__nfet_01v8 ad=0.58 pd=4.58 as=0.58 ps=4.58 w=2 l=1
+.ends
+

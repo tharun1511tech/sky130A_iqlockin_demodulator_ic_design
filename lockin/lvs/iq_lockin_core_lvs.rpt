@@ -1,0 +1,796 @@
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__pfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8_lvt     |Circuit 2: sky130_fd_pr__pfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8_lvt and sky130_fd_pr__pfet_01v8_lvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8_lvt and Circuit 2 cell sky130_fd_pr__nfet_01v8_lvt are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8_lvt is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8_lvt     |Circuit 2: sky130_fd_pr__nfet_01v8_lvt     
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8_lvt and sky130_fd_pr__nfet_01v8_lvt are equivalent.
+
+Circuit 1 cell sky130_fd_pr__nfet_01v8 and Circuit 2 cell sky130_fd_pr__nfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__nfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__nfet_01v8         |Circuit 2: sky130_fd_pr__nfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__nfet_01v8 and sky130_fd_pr__nfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__cap_mim_m3_1 and Circuit 2 cell sky130_fd_pr__cap_mim_m3_1 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__cap_mim_m3_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__cap_mim_m3_1      |Circuit 2: sky130_fd_pr__cap_mim_m3_1      
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__cap_mim_m3_1 and sky130_fd_pr__cap_mim_m3_1 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__pfet_01v8 and Circuit 2 cell sky130_fd_pr__pfet_01v8 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__pfet_01v8 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__pfet_01v8         |Circuit 2: sky130_fd_pr__pfet_01v8         
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+4                                          |4                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__pfet_01v8 and sky130_fd_pr__pfet_01v8 are equivalent.
+
+Circuit 1 cell sky130_fd_pr__res_high_po_0p69 and Circuit 2 cell sky130_fd_pr__res_high_po_0p69 are black boxes.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po_0p69 is a placeholder, treated as a black box.
+Warning: Equate pins:  cell sky130_fd_pr__res_high_po_0p69 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_pr__res_high_po_0p69  |Circuit 2: sky130_fd_pr__res_high_po_0p69  
+-------------------------------------------|-------------------------------------------
+1                                          |1                                          
+2                                          |2                                          
+3                                          |3                                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_pr__res_high_po_0p69 and sky130_fd_pr__res_high_po_0p69 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__dfrtp_1 is a black box; will not flatten Circuit 1
+Warning: Equate pins:  cell sky130_fd_sc_hd__dfrtp_1 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__dfrtp_1        |Circuit 2: sky130_fd_sc_hd__dfrtp_1        
+-------------------------------------------|-------------------------------------------
+(no matching pin)                          |1                                          
+(no matching pin)                          |1                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |6                                          
+(no matching pin)                          |6                                          
+(no matching pin)                          |7                                          
+(no matching pin)                          |7                                          
+(no matching pin)                          |8                                          
+(no matching pin)                          |8                                          
+CLK                                        |(no matching pin)                          
+D                                          |(no matching pin)                          
+RESET_B                                    |(no matching pin)                          
+VGND                                       |(no matching pin)                          
+VNB                                        |(no matching pin)                          
+VPB                                        |(no matching pin)                          
+VPWR                                       |(no matching pin)                          
+Q                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__dfrtp_1 and sky130_fd_sc_hd__dfrtp_1 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__clkbuf_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__clkbuf_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__clkbuf_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__clkbuf_2       |Circuit 2: sky130_fd_sc_hd__clkbuf_2       
+-------------------------------------------|-------------------------------------------
+(no matching pin)                          |1                                          
+(no matching pin)                          |1                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |6                                          
+(no matching pin)                          |6                                          
+A                                          |(no matching pin)                          
+VGND                                       |(no matching pin)                          
+VNB                                        |(no matching pin)                          
+VPB                                        |(no matching pin)                          
+VPWR                                       |(no matching pin)                          
+X                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__clkbuf_2 and sky130_fd_sc_hd__clkbuf_2 are equivalent.
+
+Circuit 2 cell sky130_fd_sc_hd__inv_2 is a black box; will not flatten Circuit 1
+Class sky130_fd_sc_hd__inv_2 (0):  Merged 2 parallel devices.
+Warning: Equate pins:  cell sky130_fd_sc_hd__inv_2 is a placeholder, treated as a black box.
+
+Subcircuit pins:
+Circuit 1: sky130_fd_sc_hd__inv_2          |Circuit 2: sky130_fd_sc_hd__inv_2          
+-------------------------------------------|-------------------------------------------
+(no matching pin)                          |1                                          
+(no matching pin)                          |1                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |2                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |3                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |4                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |5                                          
+(no matching pin)                          |6                                          
+(no matching pin)                          |6                                          
+A                                          |(no matching pin)                          
+VGND                                       |(no matching pin)                          
+VNB                                        |(no matching pin)                          
+VPB                                        |(no matching pin)                          
+VPWR                                       |(no matching pin)                          
+Y                                          |(no matching pin)                          
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes sky130_fd_sc_hd__inv_2 and sky130_fd_sc_hd__inv_2 are equivalent.
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_lvt_C57P9N in circuit tg_lvt (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_lvt_DKML3M in circuit tg_lvt (0)(1 instance)
+
+Subcircuit summary:
+Circuit 1: tg_lvt                          |Circuit 2: tg_lvt                          
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__pfet_01v8_lvt (1)            |sky130_fd_pr__pfet_01v8_lvt (1)            
+sky130_fd_pr__nfet_01v8_lvt (1)            |sky130_fd_pr__nfet_01v8_lvt (1)            
+Number of devices: 2                       |Number of devices: 2                       
+Number of nets: 6                          |Number of nets: 6                          
+---------------------------------------------------------------------------------------
+Resolving symmetries by property value.
+Resolving symmetries by pin name.
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: tg_lvt                          |Circuit 2: tg_lvt                          
+-------------------------------------------|-------------------------------------------
+b                                          |b                                          
+a                                          |a                                          
+en                                         |en                                         
+vss                                        |vss                                        
+en_b                                       |en_b                                       
+vdd                                        |vdd                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes tg_lvt and tg_lvt are equivalent.
+
+Subcircuit summary:
+Circuit 1: quad_clk                        |Circuit 2: quad_clk                        
+-------------------------------------------|-------------------------------------------
+sky130_fd_sc_hd__dfrtp_1 (2)               |sky130_fd_sc_hd__dfrtp_1 (2)               
+sky130_fd_sc_hd__clkbuf_2 (1)              |sky130_fd_sc_hd__clkbuf_2 (1)              
+sky130_fd_sc_hd__inv_2 (2)                 |sky130_fd_sc_hd__inv_2 (2)                 
+Number of devices: 5                       |Number of devices: 5                       
+Number of nets: 49 **Mismatch**            |Number of nets: 43 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: quad_clk                        |Circuit 2: quad_clk                        
+
+---------------------------------------------------------------------------------------
+Net: CLK_4X                                |Net: CLK_4X                                
+  sky130_fd_sc_hd__clkbuf_2/A = 1          |  sky130_fd_sc_hd__clkbuf_2/1 = 1          
+                                           |                                           
+Net: q180                                  |Net: q180                                  
+  sky130_fd_sc_hd__inv_2/Y = 1             |  sky130_fd_sc_hd__inv_2/6 = 1             
+                                           |                                           
+Net: sky130_fd_sc_hd__inv_2_1/VPB          |Net: dummy_10                              
+  sky130_fd_sc_hd__inv_2/VPB = 1           |  sky130_fd_sc_hd__dfrtp_1/proxyCLK = 1    
+                                           |                                           
+Net: sky130_fd_sc_hd__dfrtp_1_0/VPB        |Net: dummy_11                              
+  sky130_fd_sc_hd__dfrtp_1/VPB = 1         |  sky130_fd_sc_hd__dfrtp_1/proxyD = 1      
+                                           |                                           
+Net: sky130_fd_sc_hd__dfrtp_1_1/VPB        |Net: dummy_12                              
+  sky130_fd_sc_hd__dfrtp_1/VPB = 1         |  sky130_fd_sc_hd__dfrtp_1/proxyRESET_B =  
+                                           |                                           
+Net: VSUBS                                 |Net: dummy_13                              
+  sky130_fd_sc_hd__dfrtp_1/VNB = 2         |  sky130_fd_sc_hd__dfrtp_1/proxyVGND = 1   
+  sky130_fd_sc_hd__clkbuf_2/VNB = 1        |                                           
+  sky130_fd_sc_hd__inv_2/VNB = 2           |                                           
+                                           |                                           
+Net: sky130_fd_sc_hd__clkbuf_2_0/VPB       |Net: dummy_14                              
+  sky130_fd_sc_hd__clkbuf_2/VPB = 1        |  sky130_fd_sc_hd__dfrtp_1/proxyVNB = 1    
+                                           |                                           
+Net: sky130_fd_sc_hd__inv_2_0/VPB          |Net: dummy_15                              
+  sky130_fd_sc_hd__inv_2/VPB = 1           |  sky130_fd_sc_hd__dfrtp_1/proxyVPB = 1    
+                                           |                                           
+Net: dummy_16                              |Net: dummy_16                              
+  sky130_fd_sc_hd__dfrtp_1/proxy1 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPWR = 1   
+                                           |                                           
+Net: dummy_17                              |Net: dummy_17                              
+  sky130_fd_sc_hd__dfrtp_1/proxy2 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyQ = 1      
+                                           |                                           
+Net: dummy_18                              |Net: dummy_18                              
+  sky130_fd_sc_hd__dfrtp_1/proxy3 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyCLK = 1    
+                                           |                                           
+Net: dummy_19                              |Net: dummy_19                              
+  sky130_fd_sc_hd__dfrtp_1/proxy4 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyD = 1      
+                                           |                                           
+Net: dummy_20                              |Net: dummy_20                              
+  sky130_fd_sc_hd__dfrtp_1/proxy5 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyRESET_B =  
+                                           |                                           
+Net: dummy_21                              |Net: dummy_21                              
+  sky130_fd_sc_hd__dfrtp_1/proxy6 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVGND = 1   
+                                           |                                           
+Net: dummy_22                              |Net: dummy_22                              
+  sky130_fd_sc_hd__dfrtp_1/proxy7 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVNB = 1    
+                                           |                                           
+Net: dummy_23                              |Net: dummy_23                              
+  sky130_fd_sc_hd__dfrtp_1/proxy8 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPB = 1    
+                                           |                                           
+Net: dummy_24                              |Net: dummy_24                              
+  sky130_fd_sc_hd__dfrtp_1/proxy1 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPWR = 1   
+                                           |                                           
+Net: dummy_25                              |Net: dummy_25                              
+  sky130_fd_sc_hd__dfrtp_1/proxy2 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyQ = 1      
+                                           |                                           
+Net: dummy_26                              |Net: dummy_26                              
+  sky130_fd_sc_hd__dfrtp_1/proxy3 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyA = 1     
+                                           |                                           
+Net: dummy_27                              |Net: dummy_27                              
+  sky130_fd_sc_hd__dfrtp_1/proxy4 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVGND = 1  
+                                           |                                           
+Net: dummy_28                              |Net: dummy_28                              
+  sky130_fd_sc_hd__dfrtp_1/proxy5 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVNB = 1   
+                                           |                                           
+Net: dummy_29                              |Net: dummy_29                              
+  sky130_fd_sc_hd__dfrtp_1/proxy6 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVPB = 1   
+                                           |                                           
+Net: dummy_30                              |Net: dummy_30                              
+  sky130_fd_sc_hd__dfrtp_1/proxy7 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVPWR = 1  
+                                           |                                           
+Net: dummy_31                              |Net: dummy_31                              
+  sky130_fd_sc_hd__dfrtp_1/proxy8 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyX = 1     
+                                           |                                           
+Net: dummy_32                              |Net: dummy_32                              
+  sky130_fd_sc_hd__clkbuf_2/proxy1 = 1     |  sky130_fd_sc_hd__inv_2/proxyA = 1        
+                                           |                                           
+Net: dummy_33                              |Net: dummy_33                              
+  sky130_fd_sc_hd__clkbuf_2/proxy2 = 1     |  sky130_fd_sc_hd__inv_2/proxyVGND = 1     
+                                           |                                           
+Net: dummy_34                              |Net: dummy_34                              
+  sky130_fd_sc_hd__clkbuf_2/proxy3 = 1     |  sky130_fd_sc_hd__inv_2/proxyVNB = 1      
+                                           |                                           
+Net: dummy_35                              |Net: dummy_35                              
+  sky130_fd_sc_hd__clkbuf_2/proxy4 = 1     |  sky130_fd_sc_hd__inv_2/proxyVPB = 1      
+                                           |                                           
+Net: dummy_36                              |Net: dummy_36                              
+  sky130_fd_sc_hd__clkbuf_2/proxy5 = 1     |  sky130_fd_sc_hd__inv_2/proxyVPWR = 1     
+                                           |                                           
+Net: dummy_37                              |Net: dummy_37                              
+  sky130_fd_sc_hd__clkbuf_2/proxy6 = 1     |  sky130_fd_sc_hd__inv_2/proxyY = 1        
+                                           |                                           
+Net: dummy_38                              |Net: dummy_38                              
+  sky130_fd_sc_hd__inv_2/proxy1 = 1        |  sky130_fd_sc_hd__inv_2/proxyA = 1        
+                                           |                                           
+Net: dummy_39                              |Net: dummy_39                              
+  sky130_fd_sc_hd__inv_2/proxy2 = 1        |  sky130_fd_sc_hd__inv_2/proxyVGND = 1     
+                                           |                                           
+Net: dummy_40                              |Net: dummy_40                              
+  sky130_fd_sc_hd__inv_2/proxy3 = 1        |  sky130_fd_sc_hd__inv_2/proxyVNB = 1      
+                                           |                                           
+Net: dummy_41                              |Net: dummy_41                              
+  sky130_fd_sc_hd__inv_2/proxy4 = 1        |  sky130_fd_sc_hd__inv_2/proxyVPB = 1      
+                                           |                                           
+Net: dummy_42                              |Net: dummy_42                              
+  sky130_fd_sc_hd__inv_2/proxy5 = 1        |  sky130_fd_sc_hd__inv_2/proxyVPWR = 1     
+                                           |                                           
+Net: dummy_43                              |Net: dummy_43                              
+  sky130_fd_sc_hd__inv_2/proxy6 = 1        |  sky130_fd_sc_hd__inv_2/proxyY = 1        
+                                           |                                           
+Net: vss                                   |Net: vss                                   
+  sky130_fd_sc_hd__dfrtp_1/VGND = 2        |  sky130_fd_sc_hd__clkbuf_2/2 = 1          
+  sky130_fd_sc_hd__clkbuf_2/VGND = 1       |  sky130_fd_sc_hd__clkbuf_2/3 = 1          
+  sky130_fd_sc_hd__inv_2/VGND = 2          |  sky130_fd_sc_hd__dfrtp_1/4 = 2           
+                                           |  sky130_fd_sc_hd__dfrtp_1/5 = 2           
+                                           |  sky130_fd_sc_hd__inv_2/2 = 2             
+                                           |  sky130_fd_sc_hd__inv_2/3 = 2             
+                                           |                                           
+Net: vdd                                   |Net: vdd                                   
+  sky130_fd_sc_hd__dfrtp_1/VPWR = 2        |  sky130_fd_sc_hd__clkbuf_2/4 = 1          
+  sky130_fd_sc_hd__clkbuf_2/VPWR = 1       |  sky130_fd_sc_hd__clkbuf_2/5 = 1          
+  sky130_fd_sc_hd__inv_2/VPWR = 2          |  sky130_fd_sc_hd__dfrtp_1/6 = 2           
+                                           |  sky130_fd_sc_hd__dfrtp_1/7 = 2           
+                                           |  sky130_fd_sc_hd__inv_2/4 = 2             
+                                           |  sky130_fd_sc_hd__inv_2/5 = 2             
+                                           |                                           
+Net: dummy_44                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy1 = 1        |                                           
+                                           |                                           
+Net: dummy_45                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy2 = 1        |                                           
+                                           |                                           
+Net: dummy_46                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy3 = 1        |                                           
+                                           |                                           
+Net: dummy_47                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy4 = 1        |                                           
+                                           |                                           
+Net: dummy_48                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy5 = 1        |                                           
+                                           |                                           
+Net: dummy_49                              |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy6 = 1        |                                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: q90                                   |Net: q90                                   
+  sky130_fd_sc_hd__dfrtp_1/Q = 1           |  sky130_fd_sc_hd__dfrtp_1/8 = 1           
+  sky130_fd_sc_hd__inv_2/A = 1             |  sky130_fd_sc_hd__inv_2/1 = 1             
+                                           |                                           
+Net: RST_N                                 |Net: RST_N                                 
+  sky130_fd_sc_hd__dfrtp_1/RESET_B = 2     |  sky130_fd_sc_hd__dfrtp_1/3 = 2           
+                                           |                                           
+Net: q270                                  |Net: q270                                  
+  sky130_fd_sc_hd__dfrtp_1/D = 1           |  sky130_fd_sc_hd__dfrtp_1/2 = 1           
+  sky130_fd_sc_hd__inv_2/Y = 1             |  sky130_fd_sc_hd__inv_2/6 = 1             
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: q0                                    |Net: q0                                    
+  sky130_fd_sc_hd__dfrtp_1/Q = 1           |  sky130_fd_sc_hd__dfrtp_1/8 = 1           
+  sky130_fd_sc_hd__dfrtp_1/D = 1           |  sky130_fd_sc_hd__dfrtp_1/2 = 1           
+  sky130_fd_sc_hd__inv_2/A = 1             |  sky130_fd_sc_hd__inv_2/1 = 1             
+                                           |                                           
+Net: sky130_fd_sc_hd__clkbuf_2_0/X         |Net: clk_int                               
+  sky130_fd_sc_hd__dfrtp_1/CLK = 2         |  sky130_fd_sc_hd__clkbuf_2/6 = 1          
+  sky130_fd_sc_hd__clkbuf_2/X = 1          |  sky130_fd_sc_hd__dfrtp_1/1 = 2           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: quad_clk                        |Circuit 2: quad_clk                        
+
+---------------------------------------------------------------------------------------
+Instance: sky130_fd_sc_hd__inv_2_1         |Instance: sky130_fd_sc_hd__inv_2:inv2      
+  A = 2                                    |  proxyA = 1                               
+  VGND = 5                                 |  proxyVGND = 1                            
+  VNB = 5                                  |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 5                                 |  proxyVPWR = 1                            
+  Y = 2                                    |  proxyY = 1                               
+  proxy1 = 1                               |  1 = 2                                    
+  proxy2 = 1                               |  2 = 10                                   
+  proxy3 = 1                               |  3 = 10                                   
+  proxy4 = 1                               |  4 = 10                                   
+  proxy5 = 1                               |  5 = 10                                   
+  proxy6 = 1                               |  6 = 2                                    
+                                           |                                           
+Instance: sky130_fd_sc_hd__inv_2_0         |Instance: sky130_fd_sc_hd__inv_2:inv1      
+  A = 3                                    |  proxyA = 1                               
+  VGND = 5                                 |  proxyVGND = 1                            
+  VNB = 5                                  |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 5                                 |  proxyVPWR = 1                            
+  Y = 1                                    |  proxyY = 1                               
+  proxy1 = 1                               |  1 = 3                                    
+  proxy2 = 1                               |  2 = 10                                   
+  proxy3 = 1                               |  3 = 10                                   
+  proxy4 = 1                               |  4 = 10                                   
+  proxy5 = 1                               |  5 = 10                                   
+  proxy6 = 1                               |  6 = 1                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sky130_fd_sc_hd__clkbuf_2_0      |Instance: sky130_fd_sc_hd__clkbuf_2:clkbuf 
+  A = 1                                    |  proxyA = 1                               
+  VGND = 5                                 |  proxyVGND = 1                            
+  VNB = 5                                  |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 5                                 |  proxyVPWR = 1                            
+  X = 3                                    |  proxyX = 1                               
+  proxy1 = 1                               |  1 = 1                                    
+  proxy2 = 1                               |  2 = 10                                   
+  proxy3 = 1                               |  3 = 10                                   
+  proxy4 = 1                               |  4 = 10                                   
+  proxy5 = 1                               |  5 = 10                                   
+  proxy6 = 1                               |  6 = 3                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: sky130_fd_sc_hd__dfrtp_1_1       |Instance: sky130_fd_sc_hd__dfrtp_1:dff2    
+  CLK = 3                                  |  proxyCLK = 1                             
+  D = 3                                    |  proxyD = 1                               
+  RESET_B = 2                              |  proxyRESET_B = 1                         
+  VGND = 5                                 |  proxyVGND = 1                            
+  VNB = 5                                  |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 5                                 |  proxyVPWR = 1                            
+  Q = 2                                    |  proxyQ = 1                               
+  proxy1 = 1                               |  1 = 3                                    
+  proxy2 = 1                               |  2 = 3                                    
+  proxy3 = 1                               |  3 = 2                                    
+  proxy4 = 1                               |  4 = 10                                   
+  proxy5 = 1                               |  5 = 10                                   
+  proxy6 = 1                               |  6 = 10                                   
+  proxy7 = 1                               |  7 = 10                                   
+  proxy8 = 1                               |  8 = 2                                    
+                                           |                                           
+Instance: sky130_fd_sc_hd__dfrtp_1_0       |Instance: sky130_fd_sc_hd__dfrtp_1:dff1    
+  CLK = 3                                  |  proxyCLK = 1                             
+  D = 2                                    |  proxyD = 1                               
+  RESET_B = 2                              |  proxyRESET_B = 1                         
+  VGND = 5                                 |  proxyVGND = 1                            
+  VNB = 5                                  |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 5                                 |  proxyVPWR = 1                            
+  Q = 3                                    |  proxyQ = 1                               
+  proxy1 = 1                               |  1 = 3                                    
+  proxy2 = 1                               |  2 = 2                                    
+  proxy3 = 1                               |  3 = 2                                    
+  proxy4 = 1                               |  4 = 10                                   
+  proxy5 = 1                               |  5 = 10                                   
+  proxy6 = 1                               |  6 = 10                                   
+  proxy7 = 1                               |  7 = 10                                   
+  proxy8 = 1                               |  8 = 3                                    
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+  Flattening non-matched subcircuits quad_clk quad_clk
+Flattening unmatched subcell sky130_fd_pr__cap_mim_m3_1_JSK86W in circuit opamp (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_NDDCQ2 in circuit opamp (0)(2 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_74X9W6 in circuit opamp (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_3NWPE3 in circuit opamp (0)(3 instances)
+Flattening unmatched subcell sky130_fd_pr__pfet_01v8_W8JXYU in circuit opamp (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__res_high_po_0p69_DU9LQN in circuit opamp (0)(1 instance)
+Flattening unmatched subcell sky130_fd_pr__nfet_01v8_EGPB7B in circuit opamp (0)(1 instance)
+
+Class opamp (0):  Merged 26 parallel devices.
+Subcircuit summary:
+Circuit 1: opamp                           |Circuit 2: opamp                           
+-------------------------------------------|-------------------------------------------
+sky130_fd_pr__cap_mim_m3_1 (1)             |sky130_fd_pr__cap_mim_m3_1 (1)             
+sky130_fd_pr__nfet_01v8 (4->3)             |sky130_fd_pr__nfet_01v8 (3)                
+sky130_fd_pr__pfet_01v8 (30->5)            |sky130_fd_pr__pfet_01v8 (7->5)             
+sky130_fd_pr__res_high_po_0p69 (1)         |sky130_fd_pr__res_high_po_0p69 (1)         
+Number of devices: 10                      |Number of devices: 10                      
+Number of nets: 10                         |Number of nets: 10                         
+---------------------------------------------------------------------------------------
+Netlists match uniquely.
+
+Subcircuit pins:
+Circuit 1: opamp                           |Circuit 2: opamp                           
+-------------------------------------------|-------------------------------------------
+inn                                        |inn                                        
+inp                                        |inp                                        
+vdd                                        |vdd                                        
+ibias                                      |ibias                                      
+vss                                        |vss                                        
+out                                        |out                                        
+---------------------------------------------------------------------------------------
+Cell pin lists are equivalent.
+Device classes opamp and opamp are equivalent.
+Flattening unmatched subcell sky130_fd_pr__res_high_po_0p69_2XFEDK in circuit iq_lockin_core (0)(2 instances)
+
+Subcircuit summary:
+Circuit 1: iq_lockin_core                  |Circuit 2: iq_lockin_core                  
+-------------------------------------------|-------------------------------------------
+tg_lvt (4)                                 |tg_lvt (4)                                 
+sky130_fd_sc_hd__dfrtp_1 (2)               |sky130_fd_sc_hd__dfrtp_1 (2)               
+sky130_fd_sc_hd__clkbuf_2 (1)              |sky130_fd_sc_hd__clkbuf_2 (1)              
+sky130_fd_sc_hd__inv_2 (2)                 |sky130_fd_sc_hd__inv_2 (2)                 
+opamp (1)                                  |opamp (1)                                  
+sky130_fd_pr__res_high_po_0p69 (2)         |sky130_fd_pr__res_high_po_0p69 (2)         
+Number of devices: 12                      |Number of devices: 12                      
+Number of nets: 52 **Mismatch**            |Number of nets: 50 **Mismatch**            
+---------------------------------------------------------------------------------------
+NET mismatches: Class fragments follow (with fanout counts):
+Circuit 1: iq_lockin_core                  |Circuit 2: iq_lockin_core                  
+
+---------------------------------------------------------------------------------------
+Net: RST_N                                 |Net: RST_N                                 
+  sky130_fd_sc_hd__dfrtp_1/RESET_B = 2     |  sky130_fd_sc_hd__dfrtp_1/3 = 2           
+                                           |                                           
+Net: I_OUT                                 |Net: I_OUT                                 
+  tg_lvt/b = 2                             |  tg_lvt/b = 2                             
+  tg_lvt/a = 2                             |                                           
+  tg_lvt/en_b = 1                          |                                           
+  tg_lvt/en = 1                            |                                           
+  sky130_fd_sc_hd__inv_2/Y = 1             |                                           
+  sky130_fd_pr__res_high_po_0p69/(1|2) = 1 |                                           
+                                           |                                           
+Net: /quad_clk_0/dummy_48                  |Net: quad_clk:clk/dummy_10                 
+  sky130_fd_sc_hd__inv_2/proxy5 = 1        |  sky130_fd_sc_hd__dfrtp_1/proxyCLK = 1    
+                                           |                                           
+Net: /quad_clk_0/sky130_fd_sc_hd__dfrtp_1_ |Net: quad_clk:clk/dummy_11                 
+  sky130_fd_sc_hd__dfrtp_1/VPB = 1         |  sky130_fd_sc_hd__dfrtp_1/proxyD = 1      
+                                           |                                           
+Net: /quad_clk_0/sky130_fd_sc_hd__dfrtp_1_ |Net: quad_clk:clk/dummy_12                 
+  sky130_fd_sc_hd__dfrtp_1/VPB = 1         |  sky130_fd_sc_hd__dfrtp_1/proxyRESET_B =  
+                                           |                                           
+Net: /quad_clk_0/sky130_fd_sc_hd__inv_2_0/ |Net: quad_clk:clk/dummy_13                 
+  sky130_fd_sc_hd__inv_2/VPB = 1           |  sky130_fd_sc_hd__dfrtp_1/proxyVGND = 1   
+                                           |                                           
+Net: /quad_clk_0/sky130_fd_sc_hd__inv_2_1/ |Net: quad_clk:clk/dummy_14                 
+  sky130_fd_sc_hd__inv_2/VPB = 1           |  sky130_fd_sc_hd__dfrtp_1/proxyVNB = 1    
+                                           |                                           
+Net: /quad_clk_0/dummy_16                  |Net: quad_clk:clk/dummy_15                 
+  sky130_fd_sc_hd__dfrtp_1/proxy1 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPB = 1    
+                                           |                                           
+Net: /quad_clk_0/dummy_17                  |Net: quad_clk:clk/dummy_16                 
+  sky130_fd_sc_hd__dfrtp_1/proxy2 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPWR = 1   
+                                           |                                           
+Net: /quad_clk_0/dummy_18                  |Net: quad_clk:clk/dummy_17                 
+  sky130_fd_sc_hd__dfrtp_1/proxy3 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyQ = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_19                  |Net: quad_clk:clk/dummy_18                 
+  sky130_fd_sc_hd__dfrtp_1/proxy4 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyCLK = 1    
+                                           |                                           
+Net: /quad_clk_0/dummy_20                  |Net: quad_clk:clk/dummy_19                 
+  sky130_fd_sc_hd__dfrtp_1/proxy5 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyD = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_21                  |Net: quad_clk:clk/dummy_20                 
+  sky130_fd_sc_hd__dfrtp_1/proxy6 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyRESET_B =  
+                                           |                                           
+Net: /quad_clk_0/dummy_22                  |Net: quad_clk:clk/dummy_21                 
+  sky130_fd_sc_hd__dfrtp_1/proxy7 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVGND = 1   
+                                           |                                           
+Net: /quad_clk_0/dummy_23                  |Net: quad_clk:clk/dummy_22                 
+  sky130_fd_sc_hd__dfrtp_1/proxy8 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVNB = 1    
+                                           |                                           
+Net: /quad_clk_0/dummy_24                  |Net: quad_clk:clk/dummy_23                 
+  sky130_fd_sc_hd__dfrtp_1/proxy1 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPB = 1    
+                                           |                                           
+Net: /quad_clk_0/dummy_25                  |Net: quad_clk:clk/dummy_24                 
+  sky130_fd_sc_hd__dfrtp_1/proxy2 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyVPWR = 1   
+                                           |                                           
+Net: /quad_clk_0/dummy_26                  |Net: quad_clk:clk/dummy_25                 
+  sky130_fd_sc_hd__dfrtp_1/proxy3 = 1      |  sky130_fd_sc_hd__dfrtp_1/proxyQ = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_27                  |Net: quad_clk:clk/dummy_27                 
+  sky130_fd_sc_hd__dfrtp_1/proxy4 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVGND = 1  
+                                           |                                           
+Net: /quad_clk_0/dummy_28                  |Net: quad_clk:clk/dummy_28                 
+  sky130_fd_sc_hd__dfrtp_1/proxy5 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVNB = 1   
+                                           |                                           
+Net: /quad_clk_0/dummy_29                  |Net: quad_clk:clk/dummy_30                 
+  sky130_fd_sc_hd__dfrtp_1/proxy6 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyVPWR = 1  
+                                           |                                           
+Net: /quad_clk_0/dummy_30                  |Net: quad_clk:clk/dummy_31                 
+  sky130_fd_sc_hd__dfrtp_1/proxy7 = 1      |  sky130_fd_sc_hd__clkbuf_2/proxyX = 1     
+                                           |                                           
+Net: /quad_clk_0/dummy_31                  |Net: quad_clk:clk/dummy_32                 
+  sky130_fd_sc_hd__dfrtp_1/proxy8 = 1      |  sky130_fd_sc_hd__inv_2/proxyA = 1        
+                                           |                                           
+Net: /quad_clk_0/dummy_33                  |Net: quad_clk:clk/dummy_33                 
+  sky130_fd_sc_hd__clkbuf_2/proxy2 = 1     |  sky130_fd_sc_hd__inv_2/proxyVGND = 1     
+                                           |                                           
+Net: /quad_clk_0/dummy_34                  |Net: quad_clk:clk/dummy_34                 
+  sky130_fd_sc_hd__clkbuf_2/proxy3 = 1     |  sky130_fd_sc_hd__inv_2/proxyVNB = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_35                  |Net: quad_clk:clk/dummy_35                 
+  sky130_fd_sc_hd__clkbuf_2/proxy4 = 1     |  sky130_fd_sc_hd__inv_2/proxyVPB = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_36                  |Net: quad_clk:clk/dummy_36                 
+  sky130_fd_sc_hd__clkbuf_2/proxy5 = 1     |  sky130_fd_sc_hd__inv_2/proxyVPWR = 1     
+                                           |                                           
+Net: /quad_clk_0/dummy_37                  |Net: quad_clk:clk/dummy_37                 
+  sky130_fd_sc_hd__clkbuf_2/proxy6 = 1     |  sky130_fd_sc_hd__inv_2/proxyY = 1        
+                                           |                                           
+Net: /quad_clk_0/dummy_38                  |Net: quad_clk:clk/dummy_38                 
+  sky130_fd_sc_hd__inv_2/proxy1 = 1        |  sky130_fd_sc_hd__inv_2/proxyA = 1        
+                                           |                                           
+Net: /quad_clk_0/dummy_39                  |Net: quad_clk:clk/dummy_39                 
+  sky130_fd_sc_hd__inv_2/proxy2 = 1        |  sky130_fd_sc_hd__inv_2/proxyVGND = 1     
+                                           |                                           
+Net: /quad_clk_0/dummy_40                  |Net: quad_clk:clk/dummy_40                 
+  sky130_fd_sc_hd__inv_2/proxy3 = 1        |  sky130_fd_sc_hd__inv_2/proxyVNB = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_41                  |Net: quad_clk:clk/dummy_41                 
+  sky130_fd_sc_hd__inv_2/proxy4 = 1        |  sky130_fd_sc_hd__inv_2/proxyVPB = 1      
+                                           |                                           
+Net: /quad_clk_0/dummy_42                  |Net: quad_clk:clk/dummy_42                 
+  sky130_fd_sc_hd__inv_2/proxy5 = 1        |  sky130_fd_sc_hd__inv_2/proxyVPWR = 1     
+                                           |                                           
+Net: /quad_clk_0/dummy_43                  |Net: quad_clk:clk/dummy_43                 
+  sky130_fd_sc_hd__inv_2/proxy6 = 1        |  sky130_fd_sc_hd__inv_2/proxyY = 1        
+                                           |                                           
+Net: /quad_clk_0/dummy_44                  |Net: VIN_AC                                
+  sky130_fd_sc_hd__inv_2/proxy1 = 1        |  sky130_fd_pr__res_high_po_0p69/(1|2) = 1 
+                                           |  tg_lvt/a = 2                             
+                                           |                                           
+Net: /quad_clk_0/dummy_45                  |Net: q180                                  
+  sky130_fd_sc_hd__inv_2/proxy2 = 1        |  sky130_fd_sc_hd__inv_2/6 = 1             
+                                           |  tg_lvt/en_b = 1                          
+                                           |  tg_lvt/en = 1                            
+                                           |                                           
+Net: /quad_clk_0/dummy_46                  |Net: quad_clk:clk/clk_int                  
+  sky130_fd_sc_hd__inv_2/proxy3 = 1        |  sky130_fd_sc_hd__clkbuf_2/6 = 1          
+                                           |  sky130_fd_sc_hd__dfrtp_1/1 = 2           
+                                           |                                           
+Net: /quad_clk_0/dummy_47                  |Net: vdd                                   
+  sky130_fd_sc_hd__inv_2/proxy4 = 1        |  opamp/vdd = 1                            
+                                           |  sky130_fd_sc_hd__clkbuf_2/4 = 1          
+                                           |  sky130_fd_sc_hd__clkbuf_2/5 = 1          
+                                           |  sky130_fd_sc_hd__dfrtp_1/6 = 2           
+                                           |  sky130_fd_sc_hd__dfrtp_1/7 = 2           
+                                           |  sky130_fd_sc_hd__inv_2/4 = 2             
+                                           |  sky130_fd_sc_hd__inv_2/5 = 2             
+                                           |  tg_lvt/vdd = 4                           
+                                           |                                           
+Net: vss                                   |Net: vss                                   
+  opamp/vss = 1                            |  opamp/vss = 1                            
+  sky130_fd_pr__res_high_po_0p69/3 = 2     |  sky130_fd_pr__res_high_po_0p69/3 = 2     
+  sky130_fd_sc_hd__dfrtp_1/VGND = 2        |  sky130_fd_sc_hd__clkbuf_2/2 = 1          
+  sky130_fd_sc_hd__dfrtp_1/VNB = 2         |  sky130_fd_sc_hd__clkbuf_2/3 = 1          
+  sky130_fd_sc_hd__dfrtp_1/VPWR = 2        |  sky130_fd_sc_hd__dfrtp_1/4 = 2           
+  sky130_fd_sc_hd__clkbuf_2/VGND = 1       |  sky130_fd_sc_hd__dfrtp_1/5 = 2           
+  sky130_fd_sc_hd__clkbuf_2/VNB = 1        |  sky130_fd_sc_hd__inv_2/2 = 2             
+  sky130_fd_sc_hd__clkbuf_2/VPWR = 1       |  sky130_fd_sc_hd__inv_2/3 = 2             
+  tg_lvt/vss = 4                           |  tg_lvt/vss = 4                           
+  sky130_fd_sc_hd__inv_2/VNB = 2           |                                           
+  sky130_fd_sc_hd__inv_2/VPWR = 2          |                                           
+  opamp/vdd = 1                            |                                           
+  tg_lvt/vdd = 4                           |                                           
+  sky130_fd_sc_hd__inv_2/VGND = 2          |                                           
+                                           |                                           
+Net: /quad_clk_0/dummy_49                  |(no matching net)                          
+  sky130_fd_sc_hd__inv_2/proxy6 = 1        |                                           
+                                           |                                           
+Net: /quad_clk_0/sky130_fd_sc_hd__clkbuf_2 |(no matching net)                          
+  sky130_fd_sc_hd__dfrtp_1/CLK = 2         |                                           
+  sky130_fd_sc_hd__clkbuf_2/X = 1          |                                           
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: tg_lvt_3/en                           |Net: q270                                  
+  tg_lvt/en_b = 1                          |  sky130_fd_sc_hd__dfrtp_1/2 = 1           
+  tg_lvt/en = 1                            |  sky130_fd_sc_hd__inv_2/6 = 1             
+  sky130_fd_sc_hd__dfrtp_1/D = 1           |  tg_lvt/en_b = 1                          
+  sky130_fd_sc_hd__inv_2/Y = 1             |  tg_lvt/en = 1                            
+                                           |                                           
+Net: tg_lvt_2/en                           |Net: q90                                   
+  tg_lvt/en = 1                            |  sky130_fd_sc_hd__dfrtp_1/8 = 1           
+  tg_lvt/en_b = 1                          |  sky130_fd_sc_hd__inv_2/1 = 1             
+  sky130_fd_sc_hd__dfrtp_1/Q = 1           |  tg_lvt/en = 1                            
+  sky130_fd_sc_hd__inv_2/A = 1             |  tg_lvt/en_b = 1                          
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Net: tg_lvt_0/en                           |Net: q0                                    
+  tg_lvt/en = 1                            |  tg_lvt/en = 1                            
+  tg_lvt/en_b = 1                          |  tg_lvt/en_b = 1                          
+  sky130_fd_sc_hd__dfrtp_1/Q = 1           |  sky130_fd_sc_hd__inv_2/1 = 1             
+  sky130_fd_sc_hd__dfrtp_1/D = 1           |  sky130_fd_sc_hd__dfrtp_1/8 = 1           
+  sky130_fd_sc_hd__inv_2/A = 1             |  sky130_fd_sc_hd__dfrtp_1/2 = 1           
+---------------------------------------------------------------------------------------
+DEVICE mismatches: Class fragments follow (with node fanout counts):
+Circuit 1: iq_lockin_core                  |Circuit 2: iq_lockin_core                  
+
+---------------------------------------------------------------------------------------
+Instance: quad_clk_0//sky130_fd_sc_hd__inv |Instance: quad_clk:clk/sky130_fd_sc_hd__in 
+  A = 4                                    |  proxyA = 1                               
+  VGND = 27                                |  proxyVGND = 1                            
+  VNB = 27                                 |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 27                                |  proxyVPWR = 1                            
+  Y = 4                                    |  proxyY = 1                               
+  proxy1 = 1                               |  1 = 4                                    
+  proxy2 = 1                               |  2 = 17                                   
+  proxy3 = 1                               |  3 = 17                                   
+  proxy4 = 1                               |  4 = 15                                   
+  proxy5 = 1                               |  5 = 15                                   
+  proxy6 = 1                               |  6 = 4                                    
+                                           |                                           
+Instance: quad_clk_0//sky130_fd_sc_hd__inv |Instance: quad_clk:clk/sky130_fd_sc_hd__in 
+  A = 5                                    |  proxyA = 1                               
+  VGND = 27                                |  proxyVGND = 1                            
+  VNB = 27                                 |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 27                                |  proxyVPWR = 1                            
+  Y = 8                                    |  proxyY = 1                               
+  proxy1 = 1                               |  1 = 5                                    
+  proxy2 = 1                               |  2 = 17                                   
+  proxy3 = 1                               |  3 = 17                                   
+  proxy4 = 1                               |  4 = 15                                   
+  proxy5 = 1                               |  5 = 15                                   
+  proxy6 = 1                               |  6 = 3                                    
+---------------------------------------------------------------------------------------
+
+---------------------------------------------------------------------------------------
+Instance: quad_clk_0//sky130_fd_sc_hd__dfr |Instance: quad_clk:clk/sky130_fd_sc_hd__df 
+  CLK = 3                                  |  proxyCLK = 1                             
+  D = 5                                    |  proxyD = 1                               
+  RESET_B = 2                              |  proxyRESET_B = 1                         
+  VGND = 27                                |  proxyVGND = 1                            
+  VNB = 27                                 |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 27                                |  proxyVPWR = 1                            
+  Q = 4                                    |  proxyQ = 1                               
+  proxy1 = 1                               |  1 = 3                                    
+  proxy2 = 1                               |  2 = 5                                    
+  proxy3 = 1                               |  3 = 2                                    
+  proxy4 = 1                               |  4 = 17                                   
+  proxy5 = 1                               |  5 = 17                                   
+  proxy6 = 1                               |  6 = 15                                   
+  proxy7 = 1                               |  7 = 15                                   
+  proxy8 = 1                               |  8 = 4                                    
+                                           |                                           
+Instance: quad_clk_0//sky130_fd_sc_hd__dfr |Instance: quad_clk:clk/sky130_fd_sc_hd__df 
+  CLK = 3                                  |  proxyCLK = 1                             
+  D = 4                                    |  proxyD = 1                               
+  RESET_B = 2                              |  proxyRESET_B = 1                         
+  VGND = 27                                |  proxyVGND = 1                            
+  VNB = 27                                 |  proxyVNB = 1                             
+  VPB = 1                                  |  proxyVPB = 1                             
+  VPWR = 27                                |  proxyVPWR = 1                            
+  Q = 5                                    |  proxyQ = 1                               
+  proxy1 = 1                               |  1 = 3                                    
+  proxy2 = 1                               |  2 = 4                                    
+  proxy3 = 1                               |  3 = 2                                    
+  proxy4 = 1                               |  4 = 17                                   
+  proxy5 = 1                               |  5 = 17                                   
+  proxy6 = 1                               |  6 = 15                                   
+  proxy7 = 1                               |  7 = 15                                   
+  proxy8 = 1                               |  8 = 5                                    
+---------------------------------------------------------------------------------------
+Netlists do not match.
+Port matching may fail to disambiguate symmetries.
+
+Subcircuit pins:
+Circuit 1: iq_lockin_core                  |Circuit 2: iq_lockin_core                  
+-------------------------------------------|-------------------------------------------
+I_OUT                                      |RST_N **Mismatch**                         
+vss                                        |I_OUT **Mismatch**                         
+RST_N                                      |(no pin, node is quad_clk:clk/dummy_10)    
+IBIAS                                      |IBIAS                                      
+VREF                                       |VREF                                       
+CLK_4X                                     |(no pin, node is quad_clk:clk/dummy_26)    
+Q_OUT                                      |Q_OUT                                      
+(no pin, node is /quad_clk_0/sky130_fd_sc_ |VIN_AC                                     
+(no pin, node is /quad_clk_0/dummy_32)     |CLK_4X                                     
+(no pin, node is /quad_clk_0/sky130_fd_sc_ |vdd                                        
+(no pin, node is /quad_clk_0/sky130_fd_sc_ |vss                                        
+---------------------------------------------------------------------------------------
+Cell pin lists for iq_lockin_core and iq_lockin_core altered to match.
+Device classes iq_lockin_core and iq_lockin_core are equivalent.
+
+Final result: Top level cell failed pin matching.

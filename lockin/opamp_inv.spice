@@ -1,0 +1,39 @@
+* Block 1b: Op-Amp Wired as Inverting Gain = -1 Buffer around 0.9V
+.lib /foss/pdks/sky130A/libs.tech/ngspice/sky130.lib.spice tt
+
+Vdd vdd 0 1.8
+Vref inn 0 0.9
+Vin in 0 SIN(0.9 0.3 1k)
+
+* Inverting Gain = -1 network
+Rin in inp 20k
+Rfb inp out 20k
+
+* Reference bias current (10 uA)
+Ib vbp 0 10u
+XPb vbp vbp vdd vdd sky130_fd_pr__pfet_01v8 W=20 L=0.5
+
+* Stage 1
+XPt tail vbp vdd vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5
+XP1 d1 inp tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XP2 d2 inn tail vdd sky130_fd_pr__pfet_01v8 W=40 L=0.5 m=2
+XN1 d1 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+XN2 d2 d1 0 0 sky130_fd_pr__nfet_01v8 W=2 L=1
+
+* Stage 2
+XN3 out d2 0 0 sky130_fd_pr__nfet_01v8 W=8 L=1
+XP3 out vbp vdd vdd sky130_fd_pr__pfet_01v8 W=80 L=0.5
+
+* Miller compensation + load
+Rc d2 cm 2k
+Cc cm out 1p
+CL out 0 2p
+
+.control
+tran 5u 3m
+meas tran in_pp pp v(in) from=1m to=3m
+meas tran out_pp pp v(out) from=1m to=3m
+meas tran out_avg avg v(out) from=1m to=3m
+plot v(in) v(out)
+.endc
+.end
